@@ -87,8 +87,8 @@ The world must feel lived-in from the very first login. The base state is pre-au
 
 - **4.4.1. Company:** A fictitious French investment bank (placeholder name, e.g., "Banque Artois"). The user works in its Global Markets technology division.
 - **4.4.2. Organization Structure:**
-    - The user belongs to the **Equity Trading department** (~22 people), which owns the technology supporting the bank's equities trading business.
-    - Within it, the user joins the **Infrastructure sub-team** (5 people including the user), responsible for the servers, network, and hardware underpinning the trading systems.
+    - The user belongs to the **Engineering department** (~22 people), which owns the bank's technology and infrastructure.
+    - Within it, the user joins the **Infrastructure team** (5 people including the user), responsible for the servers, network, and hardware underpinning the bank's systems.
 - **4.4.3. The User's Immediate Team (5 people):**
     - **Team Lead** (the user's "leader"): manages the infrastructure team, assigns work, reviews deliverables.
     - **Senior Engineer** (the user's "mentor"): an experienced colleague who guides the new joiner day-to-day.
